@@ -1,0 +1,23 @@
+.button {
+  display: inline-block;
+  padding: 13px 20px;
+  border-radius: 40px;
+  background-color: $colorBtn;
+  outline: 2px solid $colorBtn;
+  transition-property: color, background-color;
+  transition-duration: 250ms;
+  transition-timing-function: linear;
+  &:hover {
+    color: $colorBtn;
+    background-color: $colorTextPrimary;
+  }
+}
+
+.button--invert {
+  color: $colorBtn;
+  background-color: $colorTextPrimary;
+  &:hover {
+    color: $colorTextPrimary;
+    background-color: $colorBtn;
+  }
+}

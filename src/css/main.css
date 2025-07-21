@@ -1,0 +1,88 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol {
+  padding: 0;
+  margin: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  border: 0;
+  outline: 0;
+  color: inherit;
+  font-size: inherit;
+  font-family: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+}
+
+body {
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.container {
+  max-width: 945px;
+  min-width: 320px;
+  padding-inline: 15px;
+  margin-inline: auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 20px;
+  border-radius: 40px;
+  background-color: #ff4e50;
+  outline: 2px solid #ff4e50;
+  transition-property: color, background-color;
+  transition-duration: 250ms;
+  transition-timing-function: linear;
+}
+.button:hover {
+  color: #ff4e50;
+  background-color: #ffffff;
+}
+
+.button--invert {
+  color: #ff4e50;
+  background-color: #ffffff;
+}
+.button--invert:hover {
+  color: #ffffff;
+  background-color: #ff4e50;
+}
+
+.hero {
+  min-height: 100dvh;
+  background-image: url(../img/hero/background.jpg);
+  background-size: cover;
+  background-position: center;
+}
