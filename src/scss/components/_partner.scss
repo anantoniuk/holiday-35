@@ -1,0 +1,43 @@
+.partner {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+.partner__photo {
+  position: relative;
+  &::after {
+    position: absolute;
+    content: "";
+    width: 35px;
+    height: 35px;
+    bottom: 0;
+    right: 0;
+    border: 4px solid $colorTextPrimary;
+    border-radius: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
+$partners: (
+  "bradley": "#FF4E50",
+  "lucas": "#FFA507",
+  "heather": "#1CD7AD",
+  "anna": "#4E73DB",
+);
+@each $name, $color in $partners {
+  .partner__photo--#{$name}::after {
+    background-color: #{$color};
+    background-image: url(../img/partners/#{$name}/icon.svg);
+  }
+}
+
+.partner__name {
+  color: $colorTextSecondary;
+}
+.partner__text {
+  font-family: $fontSecondary;
+  font-weight: 300;
+  color: $colorTextTertiary;
+  text-align: center;
+}
